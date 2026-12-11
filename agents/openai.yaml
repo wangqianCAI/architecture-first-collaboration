@@ -1,0 +1,4 @@
+interface:
+  display_name: "架构先行协作"
+  short_description: "先审模块图与接口，再实现；每轮在图上标明改动、影响范围和验证结果"
+  default_prompt: "请用 $architecture-first-collaboration 把我的需求画成模块图，说明接口和待确认的决定，等我审图后再实现。"
